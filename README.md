@@ -1,2 +1,15 @@
-# txlabs-knowledge-base
-TXLabs Developer Knowledge Base – Hardware Integrations, APIs, Code Examples &amp; Technical Documentation
+# TXLabs Developer Knowledge Base
+
+Hardware-Integrationen, APIs, Codebeispiele und technische Dokumentation.
+
+## Integrationen
+
+- [Solakon PowerTracker IR – Local REST API](integrations/solakon-powertracker-ir/README.md)
+
+## TXLabs
+
+[txlabs.de](https://txlabs.de)
+
+Technologie. Weitergedacht.
+
+**EXPLORE · SHARE · CREATE**
