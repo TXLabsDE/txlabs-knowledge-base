@@ -1,0 +1,16 @@
+{
+  "device": {
+    "hw": "IR01",
+    "hw_rev": "rev2",
+    "fw_ver": "v0.9.2"
+  },
+  "extracted": {
+    "instantaneous_power_w": 600,
+    "instantaneous_power_l1_w": 300,
+    "instantaneous_power_l2_w": 200,
+    "instantaneous_power_l3_w": 100,
+    "energy_summation_kwh": 1234.5,
+    "negative_energy_summation_kwh": 123.4,
+    "meter": "APA (passive_sml)"
+  }
+}
