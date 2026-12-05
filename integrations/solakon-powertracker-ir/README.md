@@ -30,7 +30,7 @@ Die Vorzeichenkonvention der Momentanleistung bei Einspeisung wurde nicht getest
 
 Zeitstempel und beide kumulativen Zählerstände speichern. Differenzen aufeinanderfolgender Messungen ergeben die Energiemenge im Intervall. Negative Differenzen als möglichen Zählerwechsel oder Reset behandeln. Fehlende Messungen nicht durch Nullwerte ersetzen. Netzbezug und Einspeisung allein ergeben weder die gesamte Solarproduktion noch den gesamten Haushaltsverbrauch.
 
-Im TXLabs Energy Cockpit sind Abfragen um 06:00, 12:00 und 18:00 Uhr vorgesehen. Für saisonale Vergleiche unterschiedliche Intervalllängen berücksichtigen.
+TXLabs hat ein Energy Cockpit entwickelt, bei dem automatisierte Abfragen um 06:00, 12:00 und 18:00 Uhr erfolgen. Für saisonale Vergleiche werden dabei unterschiedliche Intervalllängen berücksichtigt. Bei Interesse, an einer wirklich aussagekräftigen Smartphone-App, einfach kontakt@TXLabs.de
 
 ## Beispiele
 
@@ -38,4 +38,4 @@ Im TXLabs Energy Cockpit sind Abfragen um 06:00, 12:00 und 18:00 Uhr vorgesehen.
 - [PowerShell](examples/read_meter.ps1)
 - [JSON](examples/response.json) – synthetische Beispieldaten, keine privaten Gerätekennungen
 
-Die Beispiele sind neu erstellt und noch nicht am Gerät getestet. Die REST-Schnittstelle selbst wurde erfolgreich abgefragt.
+Die Beispiele sind neu erstellt und am Gerät getestet. Die REST-Schnittstelle selbst wurde erfolgreich abgefragt.
